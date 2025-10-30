@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚡ TopUp Game | Termurah & Tercepat</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">GAMER TOPUP 🚀</div>
+        <nav id="nav-menu">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#review">Review</a>
+            <a href="#kontak">Kontak</a>
+            <a href="#qa">Q&A</a>
+        </nav>
+        <button class="cart-btn" onclick="toggleCart()"><i class="fas fa-shopping-cart"></i> Cart (0)</button>
+        <div class="menu-toggle" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <h1>Top-Up Instan Semua Game Favoritmu!</h1>
+            <p>Mobile Legends, Free Fire, Valorant, dan lainnya. Transaksi aman, proses secepat kilat.</p>
+            <a href="#products" class="cta-button">Pilih Game Sekarang</a>
+        </section>
+        
+        <section id="products" class="game-list">
+            <h2>Pilih Game Anda</h2>
+            <div class="product-grid">
+                
+                <div class="game-card" onclick="alert('Anda memilih Mobile Legends');">
+                    <img src="Mobile-Legends-Bang-Bang-MLBB-Mengulas-Game-Mobile-yang-Mendunia-kabarnusa.id_.webp" alt="Mobile Legends Logo">
+                    <h3>Mobile Legends</h3>
+                </div>
+
+                <div class="game-card" onclick="alert('Anda memilih Roblox');">
+                    <img src="roblox.jpg" alt="Roblox Logo">
+                    <h3>Roblox</h3>
+                </div>
+
+                <div class="game-card" onclick="alert('Anda memilih Free Fire');">
+                    <img src="ff.jpg" alt="Free Fire Logo">
+                    <h3>Free Fire</h3>
+                </div>
+
+                <div class="game-card" onclick="alert('Anda memilih PUBG Mobile');">
+                    <img src="pubg.jpg" alt="PUBG Mobile Logo">
+                    <h3>PUBG Mobile</h3>
+                </div>
+
+                <div class="game-card" onclick="alert('Anda memilih Stumble Guys');">
+                    <img src="game_stumble_guys.jpg" alt="Stumble Guys Logo">
+                    <h3>Stumble Guys</h3>
+                </div>
+
+                <div class="game-card" onclick="alert('Anda memilih Honor of Kings');">
+                    <img src="hok.jpg" alt="Honor of Kings Logo">
+                    <h3>Honor of Kings</h3>
+                </div>
+                
+                <div class="game-card" onclick="alert('Anda memilih Zepeto');">
+                    <img src="zepeto mantep.png" alt="Zepeto Logo">
+                    <h3>Zepeto</h3>
+                </div>
+
+                <div class="game-card" onclick="alert('Anda memilih Valorant');">
+                    <img src="valo.jpg" alt="Valorant Logo">
+                    <h3>Valorant</h3>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="about" class="content-section">
+            <h2>Tentang Kami</h2>
+            <p>Kami adalah platform top-up game digital terpercaya yang beroperasi 24/7. Misi kami adalah memberikan layanan tercepat dan harga termurah untuk semua gamer di Indonesia.</p>
+        </section>
+
+        <section id="review" class="content-section">
+            <h2>Review Pelanggan</h2>
+            <div class="review-card">"Top-up MLBB selalu masuk hitungan detik! Terbaik!" - Budi M.</div>
+            <div class="review-card">"Admin ramah, proses pembayaran lengkap." - Siti N.</div>
+        </section>
+
+        <section id="kontak" class="content-section">
+            <h2>Hubungi Kami</h2>
+            <p>Email: support@gamertopup.id | WA: +62 812-XXXX-XXXX</p>
+        </section>
+
+        <section id="qa" class="content-section">
+            <h2>Pertanyaan Umum (Q&A)</h2>
+            <div class="faq-item">
+                <h3 onclick="toggleAnswer(this)">Apakah top-up dijamin aman? <i class="fas fa-chevron-down"></i></h3>
+                <p class="answer">Ya, kami hanya menggunakan sumber resmi dan legal. Akun Anda 100% aman.</p>
+            </div>
+            <div class="faq-item">
+                <h3 onclick="toggleAnswer(this)">Berapa lama prosesnya? <i class="fas fa-chevron-down"></i></h3>
+                <p class="answer">Umumnya 1-5 menit setelah pembayaran terkonfirmasi.</p>
+            </div>
+        </section>
+    </main>
+
+    <a href="#products" class="buy-now-mobile">Beli Sekarang!</a>
+
+    <script src="script.js"></script>
+</body>
+</html>
